@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="Shift_JIS">
-<title>���C�E�X�L���A�b�v�|�[�^��</title>
+<meta charset="UTF-8">
+<title>研修・スキルアップポータル</title>
 <style>
   body { font-family: "Meiryo", sans-serif; font-size: 14px; }
   h1, h2, h3 { margin: 0 0 8px 0; }
@@ -12,7 +12,7 @@
   .lead { margin: 8px 0 16px; }
   .container { display: flex; gap: 12px; margin-top: 12px; }
   .col { flex: 1; border: 1px solid #ddd; padding: 10px; border-radius: 4px; background: #f9f9f9; }
-  .badge { display: inline-block; padding: 2px 6px; font-size: 11px; border-radius: 3px; background:#ff9900; color:#fff; margin-right:4px; }
+  .badge { display: inline-block; padding: 2px 6px; font-size: 11px; border-radius: 3px; background:#ff9900; color:#fff; margin-right:4px;}
   .btn-link { display:inline-block; padding:6px 10px; margin:4px 0; background:#0056b3; color:#fff; text-decoration:none; border-radius:4px; font-size:13px; }
   .btn-link:hover { background:#003f80; }
   ul { margin: 4px 0 4px 18px; padding:0; }
@@ -24,121 +24,156 @@
 </style>
 </head>
 <body>
-<h1>���C�E�X�L���A�b�v�|�[�^��</h1>
+
+<h1>研修・スキルアップポータル</h1>
 <p class="lead">
-  �u�S���̌��C����œK��1�{��T���v�̂ł͂Ȃ��A<br>
-  <strong>�u�܂���������1�{�I�ׂΊO��ɂ����v</strong>���Ƃ�ڎw�����y�[�W�ł��B<br>
-  �����̗���ɋ߂��u���b�N����A�C�ɂȂ錤�C��1�I��ł݂Ă��������B
+  「全部の研修から最適な1本を探す」のではなく、<br>
+  <strong>「まずここから1本選べば外れにくい」</strong>ことを目指したページです。<br>
+  自分の立場に近いブロックから、気になる研修を1つ選んでみてください。
 </p>
+
 <div class="container">
+  <!-- 左：立場を選ぶナビ -->
   <div class="col">
-    <h2>1. �܂��͎����̗����I��</h2>
-    <p>���Ă͂܂���̂��N���b�N���Ă��������B</p>
-    <a class="btn-link" href="#young">�������i�`����5�N�ږڈ��j</a><br>
-    <a class="btn-link" href="#mid">�����E���[�_�[������</a><br>
-    <a class="btn-link" href="#mgr">�Ǘ��E����</a><br>
-    <a class="btn-link" href="#license">���i�E�����΍�</a>
+    <h2>1. まずは自分の立場を選ぶ</h2>
+    <p>当てはまるものをクリックしてください。</p>
+    <a class="btn-link" href="#young">若手向け（〜入社5年目目安）</a><br>
+    <a class="btn-link" href="#mid">中堅・リーダー候補向け</a><br>
+    <a class="btn-link" href="#mgr">管理職向け</a><br>
+    <a class="btn-link" href="#license">資格・試験対策</a>
   </div>
+
+  <!-- 中央：お知らせ -->
   <div class="col">
-    <h2>2. ���m�点�E��t���̌��C</h2>
-    <p><span class="badge">��t��</span><strong>2026�N�x �Z���N�V�������C ��W�J�n</strong><br>�E�ڍא\�����@�� <a href="#">�ڍׁE�\���y�[�W</a></p>
-    <p><span class="badge">�V��</span><strong>Schoo / e���[�j���O �������ߍu���X�V</strong><br>�E�I�����C���Ŏ�u�ł���u���̈ꕔ�����ւ��܂����B
-      �ڍׂ� <a href="#">�ڍׁE�\���y�[�W</a></p>
-    <p><strong>��i�̕������F���C�����K�C�h</strong><br>�E���������C�ɑ���o���ۂ́u�������v��u�t�H���[�v�̃|�C���g��1���ɂ܂Ƃ߂Ă��܂��B
-      PDF�_�E�����[�h�F <a href="#">�ڍׁE�\���y�[�W</a></p>
+    <h2>2. お知らせ・受付中の研修</h2>
+    <p><span class="badge">受付中</span>
+      <strong>2026年度 セレクション研修 募集開始</strong><br>
+      ・詳細・申込方法は <a href="#">こちら（社内案内ページへのリンク）</a>
+    </p>
+    <p><span class="badge">新着</span>
+      <strong>Schoo / eラーニング おすすめ講座更新</strong><br>
+      ・オンラインで受講できる講座の一部を入れ替えました。<br>
+      ・詳細は <a href="#">「オンライン研修おすすめ一覧」</a> を参照ください。
+    </p>
     <p>
-      <strong>��i�̕������F���C�����K�C�h</strong><br>
-      �E���������C�ɑ���o���ۂ́u�������v��u�t�H���[�v�̃|�C���g��1���ɂ܂Ƃ߂Ă��܂��B<br>
-      �EPDF�_�E�����[�h�F<a href="#">���C�����K�C�h�iPDF�j</a>
+      <strong>上司の方向け：研修応援ガイド</strong><br>
+      ・部下を研修に送り出す際の「声かけ」や「フォロー」のポイントを1枚にまとめています。<br>
+      ・PDFダウンロード：<a href="#">研修応援ガイド（PDF）</a>
     </p>
   </div>
+
+  <!-- 右：よくある質問 -->
   <div class="col">
-    <h2>3. �悭���鎿��E�������Ƃ���</h2>
-    <h3>Q. �ǂ̌��C��I�ׂ΂悢��������܂���</h3>
-    <p class="small">�� �܂��͂��̃y�[�W�́u��������3�{�v����1�I��ł݂Ă��������B
-      ����ł������ꍇ�́A�܂ł����k���������B <a href="#contact">�֘A�����N</a></p>
-    <h3>Q. �Z�����ē����������܂���</h3>
-    <p class="small">�� �I�����C���E�I���f�}���h�`���̌��C���p�ӂ��Ă��܂��B
-       �����m�F���������B <a href="#">�֘A�����N</a></p>
-    <h3>Q. ��i�ւ̑��k�̎d����������܂���</h3>
-    <p class="small">�� �]���ʒk��1on1�̂Ƃ��ɁA�u���̃y�[�W�́������C�ɋ���������܂��v�ƌ����Ȃ��瑊�k����̂��X���[�Y�ł��B</p>
+    <h2>3. よくある質問・困ったときは</h2>
+    <h3>Q. どの研修を選べばよいか分かりません</h3>
+    <p class="small">
+      → まずはこのページの「おすすめ3本」から1つ選んでみてください。<br>
+      それでも迷う場合は、<a href="#contact">人材開発委員会窓口</a>までご相談ください。
+    </p>
+    <h3>Q. 忙しくて日程が合いません</h3>
+    <p class="small">
+      → オンライン・オンデマンド形式の研修も用意しています。<br>
+      <a href="#">オンライン研修一覧</a> をご確認ください。
+    </p>
+    <h3>Q. 上司への相談の仕方が分かりません</h3>
+    <p class="small">
+      → 評価面談や1on1のときに、「このページの○○研修に興味があります」と見せながら相談するのがスムーズです。
+    </p>
   </div>
 </div>
 
-<h2 id="young">��������������3�{�i�`����5�N�ږڈ��j</h2>
-<p class="small">�Љ�l�Ƃ��Ă̊�b�͂��ł߂������Ɍ��������C�ł��B</p>
+<!-- レベル別おすすめ ここから -->
+
+<h2 id="young">若手向けおすすめ3本（〜入社5年目目安）</h2>
+<p class="small">社会人としての基礎力を固めたい方に向けた研修です。</p>
+
 <div class="card">
-  <div class="card-title">�y��z��A���E�R�~���j�P�[�V������b���C�i*****�x���_�[���j</div>
+  <div class="card-title">【例】報連相・コミュニケーション基礎研修（ベンダー名）</div>
   <p class="small">
-    ����Ȑl�ɁF��i���y�ւ̕�A�������܂��ł��Ă��Ȃ��Ɗ����� / �����̈ӌ���`����̂����<br>
-    �ꌾ�R�����g�F��A���́u�^�v����w�ׂ邽�߁A�ǂ̕����ł��g������e�ł��B<br>
-    �`���E���ԁF�W�� or �I�����C�� / 1��<br>
-    �\���F<a href="#">�ڍׁE�\���y�[�W</a>
+    こんな人に：上司や先輩への報連相がうまくできていないと感じる / 自分の意見を伝えるのが苦手<br>
+    一言コメント：報連相の「型」から学べるため、どの部署でも使える内容です。<br>
+    形式・時間：集合 or オンライン / 1日<br>
+    申込：<a href="#">詳細・申込ページ</a>
   </p>
 </div>
+
 <div class="card">
-  <div class="card-title">�y��z�d���̒i���E�^�C���}�l�W�����g���C�i�x���_�[���j</div>
+  <div class="card-title">【例】仕事の段取り・タイムマネジメント研修（ベンダー名）</div>
   <p class="small">
-    ����Ȑl�ɁF�d���������M���M���ɂȂ� / �D�揇�ʕt�������<br>
-    �ꌾ�R�����g�F�^�X�N�����ƃX�P�W���[���̑g�ݗ��ĕ��������x�[�X�Ŋw�ׂ܂��B<br>
-    �`���E���ԁF�I�����C�� / 3����<br>
-    �\���F<a href="#">�ڍׁE�\���y�[�W</a>
+    こんな人に：仕事がいつもギリギリになる / 優先順位付けが苦手<br>
+    一言コメント：タスク整理とスケジュールの組み立て方を実務ベースで学べます。<br>
+    形式・時間：オンライン / 3時間<br>
+    申込：<a href="#">詳細・申込ページ</a>
   </p>
 </div>
+
 <div class="card">
-  <div class="card-title">�y��z�r�W�l�X�}�i�[�����[�����C�e�B���O�i�x���_�[���j</div>
+  <div class="card-title">【例】ビジネスマナー＆メールライティング（ベンダー名）</div>
   <p class="small">
-    ����Ȑl�ɁF���߂ăr�W�l�X�}�i�[�𐮗������� / ���[���̏������ɕs��������<br>
-    �ꌾ�R�����g�F���O�ւ̃��[����Г��R�~���j�P�[�V�����̊�b���������܂��B<br>
-    �`���E���ԁF�I���f�}���h���� / ���v2?3����<br>
-    �\���F<a href="#">�ڍׁE�\���y�[�W</a>
+    こんな人に：改めてビジネスマナーを整理したい / メールの書き方に不安がある<br>
+    一言コメント：内外へのメールや社内コミュニケーションの基礎をおさえます。<br>
+    形式・時間：オンデマンド動画 / 合計2〜3時間<br>
+    申込：<a href="#">詳細・申込ページ</a>
   </p>
 </div>
-<h2 id="mid">�����E���[�_�[��������������3�{</h2>
-<p class="small">��y�E�v���W�F�N�g��C����闧��ɂȂ��Ă����������̌��C�ł��B</p>
+
+<h2 id="mid">中堅・リーダー候補向けおすすめ3本</h2>
+<p class="small">後輩・プロジェクトを任される立場になってきた方向けの研修です。</p>
+
 <div class="card">
-  <div class="card-title">�y��zOJT�g���[�i�[���C�i�x���_�[���j</div>
+  <div class="card-title">【例】OJTトレーナー研修（ベンダー名）</div>
   <p class="small">
-    ����Ȑl�ɁF��y�w����C����Ă��� / �������Ɏ��M���Ȃ�<br>
-    �ꌾ�R�����g�F�������̊�{�ƁA����ɍ��킹���ւ����̃|�C���g���w�ׂ܂��B<br>
-    �\���F<a href="#">�ڍׁE�\���y�[�W</a>
+    こんな人に：後輩指導を任されている / 教え方に自信がない<br>
+    一言コメント：教え方の基本と、相手に合わせた関わり方のポイントを学べます。<br>
+    申込：<a href="#">詳細・申込ページ</a>
   </p>
 </div>
-<h2 id="mgr">�Ǘ��E������������3�{</h2>
-<p class="small">�����琬��`�[���^�c�ɉۑ�������Ă���������̌��C�ł��B</p>
+<!-- ほか2本分は同様の形式で -->
+
+<h2 id="mgr">管理職向けおすすめ3本</h2>
+<p class="small">部下育成やチーム運営に課題を感じている方向けの研修です。</p>
+
 <div class="card">
-  <div class="card-title">�y��z1on1�~�[�e�B���O���H���C�i�x���_�[���j</div>
+  <div class="card-title">【例】1on1ミーティング実践研修（ベンダー名）</div>
   <p class="small">
-    ����Ȑl�ɁF�����Ƃ̑Θb�̎��Ԃ����܂��g���Ă��Ȃ��Ɗ�����<br>
-    �ꌾ�R�����g�F�Z���Ԃł����ʓI��1on1���s�����߂̎���̎d���E�i�ߕ����w�т܂��B<br>
-    �\���F<a href="#">�ڍׁE�\���y�[�W</a>
+    こんな人に：部下との対話の時間をうまく使えていないと感じる<br>
+    一言コメント：短時間でも効果的な1on1を行うための質問の仕方・進め方を学びます。<br>
+    申込：<a href="#">詳細・申込ページ</a>
   </p>
 </div>
-<h2 id="license">���i�E�����΍􂨂�����3�{</h2>
-<p class="small">��񏈗������Ȃǂ̎��i�擾��ڎw���������̍u���ł��B</p>
+<!-- ほか2本分は同様の形式で -->
+
+<h2 id="license">資格・試験対策おすすめ3本</h2>
+<p class="small">情報処理試験などの資格取得を目指す方向けの講座です。</p>
+
 <div class="card">
-  <div class="card-title">�y��z��{���Z�p�Ҏ��� �΍�u���i�x���_�[���j</div>
+  <div class="card-title">【例】基本情報技術者試験 対策講座（ベンダー名）</div>
   <p class="small">
-    �����敪�F��{���Z�p��<br>
-    �R�����g�F��b����o��X���܂ł�ԗ���������Ҍ����R�[�X�ł��B<br>
-    �\���F<a href="#">�ڍׁE�\���y�[�W</a>
+    試験区分：基本情報技術者<br>
+    コメント：基礎から出題傾向までを網羅した入門者向けコースです。<br>
+    申込：<a href="#">詳細・申込ページ</a>
   </p>
 </div>
-<h2>�֗������N�W</h2>
+<!-- ほか2本分は同様の形式で -->
+
+<h2>便利リンク集</h2>
 <ul>
-  <li><a href="#">2026�N�x �Z���N�V�������C �S�̈ꗗ�iExcel�j</a></li>
-  <li><a href="#">e���[�j���O�iSchoo ���j�g�b�v�y�[�W</a></li>
-  <li><a href="#">�ߋ��̎�u�҂̐��E����W</a></li>
-  <li><a href="#">�O�����C�x���_�[�����N�W</a></li>
+  <li><a href="#">2026年度 セレクション研修 全体一覧（Excel）</a></li>
+  <li><a href="#">eラーニング（Schoo 等）トップページ</a></li>
+  <li><a href="#">過去の受講者の声・事例集</a></li>
+  <li><a href="#">外部研修ベンダーリンク集</a></li>
 </ul>
-<h2 id="contact">���₢���킹�E���C�I�т̂����k</h2>
+
+<h2 id="contact">お問い合わせ・研修選びのご相談</h2>
 <p class="small">
-  �l�ފJ���ψ��� �����F������ ����<br>
-  �����FXXXX / ���[���FXXXX@example.co.jp<br>
-  �u�ǂ̌��C��I�ׂ΂悢�������ꍇ�́A�����Ȃ������k���������B�v
+  人材開発委員会 窓口：○○部 ○○<br>
+  内線：XXXX / メール：XXXX@example.co.jp<br>
+  「どの研修を選べばよいか迷う場合は、遠慮なくご相談ください。」
 </p>
+
 <div class="footer small">
-  �����̃y�[�W�� 2026�N�x���_�̏��ł��B���e�͗\���Ȃ��ύX�����ꍇ������܂��B
+  ※このページは 2026年度時点の情報です。内容は予告なく変更される場合があります。
 </div>
+
 </body>
 </html>
